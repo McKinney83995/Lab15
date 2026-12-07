@@ -18,28 +18,161 @@ public class App {
         Vertex<String> f = graph.insertVertex("F");
 
         graph.insertEdge(a, c, 7);
-        graph.insertEdge(a, f, 7);
+        graph.insertEdge(a, f, 3);
+        graph.insertEdge(b, d, 3);
         graph.insertEdge(c, b, 2);
-        graph.insertEdge(b, d, 1);
-        graph.insertEdge(f, a, 5);
         graph.insertEdge(d, e, 3);
-        graph.insertEdge(a, b, 4);
-        graph.insertEdge(c, d, 5);
-        graph.insertEdge(b, e, 10);
-        graph.insertEdge(b, f, 7);
+        graph.insertEdge(f, a, 5);
 
         da = new DijkstrasAlgorithm<>();
-        da.shortestPathTest(b, e, graph);
+        da.shortestPathTest(a, e, graph);
+
         da = new DijkstrasAlgorithm<>();
-        da.shortestPathTest(d, b, graph);
+        da.shortestPathTest(a, c, graph);
+
+        da = new DijkstrasAlgorithm<>();
+        da.shortestPathTest(a, f, graph);
+
+        da = new DijkstrasAlgorithm<>();
+        da.shortestPathTest(e, f, graph);
+
+        da = new DijkstrasAlgorithm<>();
+        da.shortestPathTest(e, a, graph);
+
+        da = new DijkstrasAlgorithm<>();
+        da.shortestPathTest(e, a, graph);
+
+        graph.insertEdge(a, b, 4);
+        graph.insertEdge(c, d, 5);
+        graph.insertEdge(e, c, 3);
+        graph.insertEdge(b, f, 1);
+        graph.insertEdge(d, f, 8);
+
+        da = new DijkstrasAlgorithm<>();
+        da.shortestPathTest(a, e, graph);
+
+        da = new DijkstrasAlgorithm<>();
+        da.shortestPathTest(a, c, graph);
+
+        da = new DijkstrasAlgorithm<>();
+        da.shortestPathTest(a, f, graph);
+
+        da = new DijkstrasAlgorithm<>();
+        da.shortestPathTest(e, f, graph);
+
+        da = new DijkstrasAlgorithm<>();
+        da.shortestPathTest(e, a, graph);
+
+        da = new DijkstrasAlgorithm<>();
+        da.shortestPathTest(e, a, graph);
+
+        Vertex<String> g = graph.insertVertex("G");
+        Vertex<String> h = graph.insertVertex("H");
+
+        graph.insertEdge(b, g, 2);
+        graph.insertEdge(h, e, 4);
+
+        da = new DijkstrasAlgorithm<>();
+        da.shortestPathTest(a, e, graph);
+
+        da = new DijkstrasAlgorithm<>();
+        da.shortestPathTest(a, c, graph);
+
+        da = new DijkstrasAlgorithm<>();
+        da.shortestPathTest(a, f, graph);
+
+        da = new DijkstrasAlgorithm<>();
+        da.shortestPathTest(e, f, graph);
+
+        da = new DijkstrasAlgorithm<>();
+        da.shortestPathTest(e, a, graph);
+
+        da = new DijkstrasAlgorithm<>();
+        da.shortestPathTest(e, a, graph);
+
+        graph.insertEdge(a, e, 100);
+        graph.insertEdge(d, b, 4);
+        graph.insertEdge(f, g, 3);
+        graph.insertEdge(h, f, 9);
+        graph.insertEdge(g, c, 1);
+        graph.insertEdge(c, g, 1);
+        graph.insertEdge(f, h, 4);
+
+        da = new DijkstrasAlgorithm<>();
+        da.shortestPathTest(a, e, graph);
+
+        da = new DijkstrasAlgorithm<>();
+        da.shortestPathTest(a, c, graph);
+
+        da = new DijkstrasAlgorithm<>();
+        da.shortestPathTest(a, f, graph);
+
+        da = new DijkstrasAlgorithm<>();
+        da.shortestPathTest(e, f, graph);
+
+        da = new DijkstrasAlgorithm<>();
+        da.shortestPathTest(e, a, graph);
+
+        da = new DijkstrasAlgorithm<>();
+        da.shortestPathTest(e, a, graph);
+
+        Vertex<String> i = graph.insertVertex("I");
+        Vertex<String> j = graph.insertVertex("J");
+        graph.insertEdge(b, i, 1);
+        graph.insertEdge(i, j, 2);
+        da = new DijkstrasAlgorithm<>();
+        da.shortestPathTest(a, e, graph);
+
+        da = new DijkstrasAlgorithm<>();
+        da.shortestPathTest(a, c, graph);
+
+        da = new DijkstrasAlgorithm<>();
+        da.shortestPathTest(a, f, graph);
+
+        da = new DijkstrasAlgorithm<>();
+        da.shortestPathTest(e, f, graph);
+
+        da = new DijkstrasAlgorithm<>();
+        da.shortestPathTest(e, a, graph);
+
+        da = new DijkstrasAlgorithm<>();
+        da.shortestPathTest(e, a, graph);
+
+        graph.insertEdge(c, a, 8);
+        graph.insertEdge(d, a, 5);
+        graph.insertEdge(h, c, 1);
+
+        da = new DijkstrasAlgorithm<>();
+        da.shortestPathTest(a, e, graph);
+
+        da = new DijkstrasAlgorithm<>();
+        da.shortestPathTest(a, c, graph);
+
+        da = new DijkstrasAlgorithm<>();
+        da.shortestPathTest(a, f, graph);
+
+        da = new DijkstrasAlgorithm<>();
+        da.shortestPathTest(e, f, graph);
+
+        da = new DijkstrasAlgorithm<>();
+        da.shortestPathTest(e, a, graph);
+
+        da = new DijkstrasAlgorithm<>();
+        da.shortestPathTest(e, a, graph);
+
+    }
+
+    private void extraTest() {
+        DijkstrasAlgorithm<String> da;
+        AdjacencyGraph<String> graph = new AdjacencyGraph<>();
 
         graph = new AdjacencyGraph<>();
 
-        a = graph.insertVertex("A");
-        b = graph.insertVertex("B");
-        c = graph.insertVertex("C");
-        d = graph.insertVertex("D");
-        e = graph.insertVertex("E");
+        Vertex<String> a = graph.insertVertex("A");
+        Vertex<String> b = graph.insertVertex("B");
+        Vertex<String> c = graph.insertVertex("C");
+        Vertex<String> d = graph.insertVertex("D");
+        Vertex<String> e = graph.insertVertex("E");
 
         graph.insertEdge(a, b, 10);
         graph.insertEdge(a, c, 1);
@@ -60,7 +193,7 @@ public class App {
         c = graph.insertVertex("C");
         d = graph.insertVertex("D");
         e = graph.insertVertex("E");
-        f = graph.insertVertex("F");
+        Vertex<String> f = graph.insertVertex("F");
         Vertex<String> g = graph.insertVertex("G");
         Vertex<String> h = graph.insertVertex("H");
         graph.insertEdge(a, b, 4);
@@ -101,8 +234,8 @@ public class App {
         List<Vertex<String>> vertices = new ArrayList<>();
         graph = new AdjacencyGraph<>();
 
-        for (int i = 0; i < 20; i++) {
-            vertices.add(graph.insertVertex("V" + i));
+        for (int I = 0; I < 20; I++) {
+            vertices.add(graph.insertVertex("V" + I));
         }
 
         graph.insertEdge(vertices.get(0), vertices.get(1), 4);
@@ -123,13 +256,13 @@ public class App {
 
 class DijkstrasAlgorithm<V> {
     class Walk implements Comparable<Walk> {
-        int totalWeight; //so we can keep track of what path we should check first
-        LinkedHashSet<Vertex<V>> steps; //to make sure we dont get stuck in a loop
+        int totalWeight; // so we can keep track of what path we should check first
+        LinkedHashSet<Vertex<V>> steps; // to make sure we dont get stuck in a loop
 
         Walk(Edge<V> current) {
             steps = new LinkedHashSet<>();
-            steps.addLast(current.getEnd()); //adds the very first edge to the hash set
-            totalWeight = current.getWeight(); 
+            steps.addLast(current.getEnd()); // adds the very first edge to the hash set
+            totalWeight = current.getWeight();
         }
 
         Walk(Edge<V> e, Walk past) {
@@ -161,10 +294,7 @@ class DijkstrasAlgorithm<V> {
                             : ("the end " + end.getValue())))));
             return -1;
         }
-        if (graph.getVertexDegree(start) < 1) {
-            System.out.println("Error -- no vertices for start");
-            return -1;
-        }
+
         walks = new PriorityQueue<>();
 
         for (Edge<V> edge : graph.getEdges(start)) {
@@ -175,10 +305,10 @@ class DijkstrasAlgorithm<V> {
             Walk step = walks.poll();
             if (step.contains(end))
                 return step.getNumOfSteps();
-            
+
             for (Edge<V> edge : graph.getEdges(step.steps.getLast())) {
-                if (step.contains(edge.getEnd())) //if next vertex has already been visited
-                    continue; 
+                if (step.contains(edge.getEnd())) // if next vertex has already been visited
+                    continue;
 
                 walks.add(new Walk(edge, step));
             }
